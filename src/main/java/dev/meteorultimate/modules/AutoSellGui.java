@@ -215,6 +215,8 @@ public class AutoSellGui extends Module {
 
     @Override
     public void onActivate() {
+                // Stopped mid-move (for example by Panic): put a stack held on the cursor back where it came from.
+        if (stage == Stage.PICKED_UP || stage == Stage.PLACE_PENDING) returnCursorItem();
         resetCycle();
         ticks = 0;
         reopenAtTick = 0;
