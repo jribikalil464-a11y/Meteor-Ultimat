@@ -9,6 +9,8 @@ import dev.meteorultimate.modules.SessionStats;
 import dev.meteorultimate.modules.InventoryMonitor;
 import dev.meteorultimate.modules.ResourceCounter;
 import dev.meteorultimate.modules.CoordinateHud;
+import dev.meteorultimate.modules.UltimatePanic;
+import dev.meteorultimate.modules.PerformanceMonitor;
 import meteordevelopment.meteorclient.addons.MeteorAddon;
 import meteordevelopment.meteorclient.systems.modules.Category;
 import meteordevelopment.meteorclient.systems.modules.Modules;
@@ -27,6 +29,8 @@ public class MeteorUltimate extends MeteorAddon {
         Modules.get().add(new InventoryMonitor());
         Modules.get().add(new ResourceCounter());
         Modules.get().add(new CoordinateHud());
+        Modules.get().add(new UltimatePanic());
+        Modules.get().add(new PerformanceMonitor());
     }
 
     @Override
