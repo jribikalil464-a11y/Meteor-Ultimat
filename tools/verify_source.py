@@ -26,7 +26,7 @@ if "${" in str(metadata.get("version", "")):
 main = (SRC / "MeteorUltimate.java").read_text(encoding="utf-8")
 modules = [
     "AutoSellGui", "WorldExplorer", "SurvivalMonitor", "WaypointBeacon",
-    "WaypointManager", "SessionStats", "InventoryMonitor", "ResourceCounter", "CoordinateHud",
+    "WaypointManager", "SessionStats", "InventoryMonitor", "ResourceCounter", "CoordinateHud",    "UltimatePanic", "PerformanceMonitor",
 ]
 for name in modules:
     path = SRC / "modules" / f"{name}.java"
