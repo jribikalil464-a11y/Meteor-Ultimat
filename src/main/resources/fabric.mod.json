@@ -7,6 +7,10 @@
     "Meteor Ultimate Team"
   ],
   "description": "Lightweight Meteor addon for Minecraft 1.21.4: guarded selling, loaded-world exploration, survival and inventory warnings, resource counting, coordinates, waypoints and session statistics.",
+  "license": "GPL-3.0-only",
+  "contact": {
+    "sources": "https://github.com/jribikalil464-a11y/Meteor-Ultimat"
+  },
   "environment": "client",
   "entrypoints": {
     "meteor": [
